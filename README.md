@@ -1,190 +1,97 @@
-¡Excelente! Tienes un stack genial: un frontend moderno con **Deno / Fresh** y un backend robusto de Inteligencia Artificial/Procesamiento con **Python / Flask**.
+\# Sistema de Gestión de Entrevistas (TM-proy)
 
-Aquí tienes el archivo `.gitignore` unificado para la raíz (`TM-proy/`) y el archivo `README.md` global detallado paso a paso para que cualquiera (o tú mismo en el futuro) pueda levantar el proyecto sin fricciones.
+Este proyecto es una plataforma automatizada para la gestión y evaluación de entrevistas mediante modelos de lenguaje (LLMs). Consta de dos componentes principales comunicados de forma transparente:
 
-1\. Archivo `.gitignore` Global
--------------------------------
+*   **Backend:** API construida con **Python / Flask** encargada del procesamiento de CVs, orquestación de prompts con Ollama y persistencia de datos en MySQL.
+*   **Frontend:** Aplicación web reactiva e interactiva desarrollada con **Deno / Fresh**.
 
-Crea un archivo llamado `.gitignore` en la raíz de la carpeta `TM-proy/`. Este archivo evitará que subas entornos virtuales, archivos temporales de Python, datos cargados por usuarios (los PDFs de ejemplo) o configuraciones locales.
+\--- ## 🛠️ Requisitos Previos Antes de comenzar, asegúrate de tener instalado:
 
-Fragmento de código
+*   [Python 3.10+](https://www.python.org/downloads/)
+*   [Deno (Última versión estable)](https://deno.land/#installation)
+*   [Ollama](https://ollama.com/) (Con el modelo `llama3` descargado localmente)
+*   Servidor **MySQL** activo.
 
-    # ==========================================
-    # GITIGNORE GLOBAL (Frontend & Backend)
-    # ==========================================
-    
-    # --- Python / Flask (Backend) ---
-    __pycache__/
-    *.py[cod]
-    *$py.class
-    *.elc
-    .Python
-    env/
-    venv/
-    ENV/
-    env.bak/
-    venv.bak/
-    .env
-    .venv
-    
-    # Archivos de la base de datos local
-    *.db
-    *.sqlite3
-    
-    # Evitar subir archivos pesados / subidos por usuarios o reportes generados
-    **/storage/uploads/*.pdf
-    **/storage/reports/*
-    !**/storage/reports/.gitkeep
-    
-    # Evitar subir caches de datasets si se regeneran de forma dinámica
-    **/utils/fineTuning/hr_questions_cache.json
-    
-    # --- Deno / Fresh / Vite (Frontend) ---
-    .deno/
-    node_modules/
-    npm/
-    .env.local
-    .env.development.local
-    .env.test.local
-    .env.production.local
-    
-    # Logs
-    logs
-    *.log
-    npm-debug.log*
-    yarn-debug.log*
-    yarn-error.log*
-    pnpm-debug.log*
-    
-    # Mac/Windows archivos del sistema
-    .DS_Store
-    Thumbs.db
+\--- ## 🚀 Configuración del Backend (flask-rest) El backend expone sus servicios en el puerto `5001`. ### 1. Variables de Entorno (.env) Crea un archivo llamado `.env` dentro de la carpeta `flask-rest/` y define los parámetros del sistema, los modelos de IA y tus credenciales de MySQL:
 
-2\. Archivo `README.md` Global
-------------------------------
+PORT=5001
 
-Crea un archivo llamado `README.md` en la raíz de `TM-proy/`. Está estructurado para explicar cómo configurar tanto el entorno de Python como el de Deno desde cero.
+# Configuración del LLM (Ollama)
+OLLAMA\_URL=http://127.0.0.1:11434
+LLM\_MODEL=llama3
+LLM\_TIMEOUT=300
+LLM\_TEMPERATURE=0.1
 
-Markdown
+# Configuración de Base de Datos (MySQL)
+MYSQL\_HOST=127.0.0.1
+MYSQL\_PORT=3306
+MYSQL\_USER=root
+MYSQL\_PASSWORD=TuPasswordAqui
+MYSQL\_DATABASE=entrevistas
 
-    # Sistema de Gestión de Entrevistas (TM-proy)
-    
-    Este proyecto consta de dos partes principales:
-    1. **Backend**: API en Python utilizando Flask para el procesamiento de CVs, prompts de IA y manejo de datos.
-    2. **Frontend**: Aplicación web moderna construida con Deno y el framework Fresh.
-    
-    ---
-    
-    ## 🛠️ Requisitos Previos
-    
-    Asegúrate de tener instalado en tu sistema:
-    * **Python**: Versión 3.10 o superior.
-    * **Deno**: Última versión estable.
-    
-    ---
-    
-    ## 🚀 Configuración del Backend (Flask)
-    
-    El backend corre en el puerto `5001` (configurado para no entrar en conflicto con el puerto por defecto de MacOS o Deno).
-    
-    ### 1. Crear y activar el entorno virtual
-    Dirígete a la carpeta del backend e inicia un entorno virtual (`venv`):
-    
-    **En Windows (PowerShell):**
-    ```bash
-    python -m venv venv
-    .\venv\Scripts\Activate.ps1
+# Parámetros del Negocio
+CV\_MAX\_CHARS=6000
+CV\_MAX\_PAGES=4
+INTERVIEW\_QUESTIONS\_COUNT=8
+
+\### 2. Entorno Virtual y Dependencias Desde la terminal, navega a la carpeta del backend y ejecuta los siguientes comandos: **En Windows (PowerShell):**
+
+cd flask-rest
+python -m venv venv
+.\\venv\\Scripts\\Activate.ps1
+pip install -r requirements.txt
 
 **En Linux / macOS:**
 
-Bash
+cd flask-rest
+python3 -m venv venv
+source venv/bin/activate
+pip install -r requirements.txt
 
-    python3 -m venv venv
-    source venv/bin/activate
+\### 3. Inicializar la Base de Datos Asegúrate de que tu servicio MySQL esté corriendo y que los datos del `.env` sean correctos. Luego ejecuta el script para estructurar las tablas:
 
-### 2\. Instalar dependencias
+python init\_db.py
 
-Con el entorno virtual activo, instala los paquetes necesarios:
+\### 4. Lanzar el Servidor Inicia la API de Flask:
 
-Bash
+python app.py
 
-    pip install -r requirements.txt
+\--- ## 🌐 Configuración del Frontend (frontend) El frontend se encarga de la interfaz de usuario y delega las peticiones del negocio al backend. ### 1. Instalación de Deno (Si no lo tienes)
 
-### 3\. Inicializar la Base de Datos
+Plataforma
 
-Antes de correr la app por primera vez, ejecuta el script de inicialización:
+Comando de Instalación
 
-Bash
+**Windows (Winget)**
 
-    python init_db.py
+`winget install Denoland.Deno`
 
-### 4\. Ejecutar la aplicación
+**Windows (PowerShell)**
 
-Para levantar el servidor Flask en el puerto `5001`:
+`irm https://deno.land/install.ps1 | iex`
 
-Bash
+**macOS / Linux**
 
-    flask run --port=5001
-    # O directamente si tu script app.py define el puerto:
-    python app.py
+`curl -fsSL https://deno.land/x/install/install.sh | sh`
 
-🌐 Configuración del Frontend (Deno / Fresh)
---------------------------------------------
+\### 2. Ejecutar en Modo Desarrollo Navega a la carpeta del frontend. Deno se encargará de resolver y cachear los paquetes automáticamente la primera vez que inicies el servidor.
 
-El frontend utiliza **Deno**, un entorno seguro para JavaScript y TypeScript que no requiere de `npm install` tradicional para las dependencias base, pero usa Vite para ciertos recursos del cliente.
+cd frontend
+deno task start
 
-### 1\. Instalación de Deno (Si no lo tienes)
+> **Nota de Proxying:** El proyecto incluye el script `flaskProxy.ts`. Toda petición dirigida hacia las rutas `/api/*` en el frontend será redirigida automáticamente hacia `http://localhost:5001`.
 
-**Vía Winget (Windows):**
+\--- ## 📁 Estructura General del Espacio de Trabajo
 
-Bash
-
-    winget install Denoland.Deno
-
-**Vía PowerShell (Windows):**
-
-PowerShell
-
-    irm [https://deno.land/install.ps1](https://deno.land/install.ps1) | iex
-
-**Vía Shell (macOS / Linux):**
-
-Bash
-
-    curl -fsSL [https://deno.land/x/install/install.sh](https://deno.land/x/install/install.sh) | sh
-
-**Vía Chocolatey (Windows alternativo):**
-
-Bash
-
-    choco install deno
-
-### 2\. Ejecutar el Frontend en modo desarrollo
-
-Entra a la carpeta del frontend y ejecuta el comando de inicio de Fresh. Deno descargará automáticamente las dependencias declaradas en `deno.json` en su primer inicio.
-
-Bash
-
-    deno task start
-
-_Nota: El frontend incluye un proxy (`flaskProxy.ts`) configurado para redirigir las peticiones de `/api` hacia `http://localhost:5001` de manera automática._
-
-📁 Estructura del Proyecto General
-----------------------------------
-
-Plaintext
-
-    TM-proy/
-    ├── [Backend Folder]/       # Código Flask (Modelos, Servicios, Prompts)
-    │   ├── storage/            # Almacenamiento local de CVs y Reportes (Ignorado en Git)
-    │   ├── app.py              # Punto de entrada Flask (Puerto 5001)
-    │   └── requirements.txt    # Dependencias de Python
-    └── [Frontend Folder]/      # Código Deno / Fresh
-        ├── islands/            # Componentes interactivos del cliente (Counters, Wizards)
-        ├── routes/             # Rutas y páginas de la aplicación
-        └── deno.json           # Configuración y scripts de Deno
----
-    
-    ### 💡 Un par de consejos antes de hacer el `git push`:
-    1. Asegúrate de que los nombres de las carpetas en la sección *Estructura del Proyecto General* del `README.md` coincidan exactamente con cómo llamaste a tus carpetas de Frontend y Backend.
-    2. Si tienes variables de entorno secretas (como API keys de Mistral o Llama), crea un archivo `.env.example` en la carpeta del backend con valores vacíos para que el resto sepa qué variables se necesitan sin exponer tus credenciales reales.
+TM-proy/
+├── flask-rest/               # API Backend (Flask)
+│   ├── config/               # Configuraciones del sistema (settings.py)
+│   ├── database/             # Mapeo y conexión (db.py, models.py)
+│   ├── storage/              # Repositorio local de archivos (Subidas y Reportes)
+│   ├── utils/                # Lectores de PDF y herramientas de FineTuning
+│   ├── .env                  # Variables sensibles del entorno (Ignorado en Git)
+│   └── app.py                # Entrada principal del Backend
+└── frontend/                 # Aplicación Cliente (Deno + Fresh)
+    ├── islands/              # Componentes interactivos e hidratados en el cliente
+    ├── routes/               # Manejador de rutas estáticas y dinámicas
+    └── deno.json             # Manifiesto de tareas y dependencias de Deno
