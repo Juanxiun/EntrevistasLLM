@@ -1,0 +1,398 @@
+[
+  {
+    "id": 1001,
+    "nombre": "Juan Pérez",
+    "titulo": "Desarrollador Full Stack",
+    "score_general": 5.6,
+    "veredicto": "NO APTO",
+    "created_at": "2026-06-17T04:32:28.908139",
+    "candidate_profile": {
+      "años_experiencia": "4",
+      "backend": [
+        "Python",
+        "Flask",
+        "FastAPI"
+      ],
+      "bases_datos": [
+        "PostgreSQL",
+        "MySQL"
+      ],
+      "certificaciones": [],
+      "cloud": [],
+      "debilidades": [],
+      "experiencia": "4",
+      "fortalezas": [],
+      "frontend": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "React"
+      ],
+      "idiomas": [
+        "Español (Nativo)",
+        "Inglés (Intermedio)"
+      ],
+      "nombre": "Juan Pérez",
+      "resumen": "Desarrollador Full Stack con 4 años de experiencia en aplicaciones web empresariales, desarrollo de APIs REST, bases de datos relacionales y desarrollo frontend con React.",
+      "stack_tecnologico": [
+        "Python",
+        "Flask",
+        "PostgreSQL",
+        "Docker",
+        "Git"
+      ],
+      "titulo": "Desarrollador Full Stack"
+    },
+    "questions": [
+      {
+        "id": 1,
+        "question": "¿Cómo manejarías una situación en la que un desarrollador frontend y backend estén trabajando en el mismo proyecto, pero con diferentes estilos de trabajo?",
+        "type": "hr"
+      },
+      {
+        "id": 2,
+        "question": "¿Cuál es tu experiencia con APIs REST y cómo has implementado autenticación y autorización en proyectos anteriores?",
+        "type": "technical"
+      },
+      {
+        "id": 3,
+        "question": "¿Cómo optimizarías el rendimiento de una aplicación web que utiliza React y Flask?",
+        "type": "technical"
+      },
+      {
+        "id": 4,
+        "question": "Describe a time when you had to work with a team member who had a different working style. How did you adapt and what was the outcome?",
+        "type": "hr"
+      },
+      {
+        "id": 5,
+        "question": "¿Cómo manejarías la integración de un servicio externo en una aplicación web utilizando Flask y Python?",
+        "type": "technical"
+      },
+      {
+        "id": 6,
+        "question": "¿Cuál es tu experiencia con Docker y cómo has utilizado contenedores para desplegar aplicaciones web?",
+        "type": "technical"
+      },
+      {
+        "id": 7,
+        "question": "Do you prefer working independently or in teams? Why?",
+        "type": "hr"
+      },
+      {
+        "id": 8,
+        "question": "¿Cómo implementarías un sistema de cacheo en una aplicación web utilizando Python y Flask?",
+        "type": "technical"
+      }
+    ],
+    "answers": {
+      "1": "primero juntaría todas las tareas que tenemos, y centralizaría toda la información (junto a los trabajos) y usar una metodología ágil u otro tipo de metodología para que se adecué al estilo de la aplicación a desarrollar",
+      "2": "tengo una experiencia avanzada, las autenticaciones las manejo para limitar accesos a usuarios desde la api, como el limite de peticiones o acceso a servicios o rutas dependiendo de la arquitectura del sistema",
+      "3": "primero quitaría dependencias innecesarias de React que nomas consumen recursos, separaría trabajos y tendría una arquitectura separada del backend y frontend para no sobrecargar Flask y usaría procesos asíncronos.\r\npara la carga de imágenes o multimedia usaria un codigo que solo cargue la imagen o multimedia cuando el usuario lo vea.",
+      "4": "no tuve una experiencia similar a la que mencionas, no tengo experiencia laboral, solo un caso similar que me paso en la universidad y al adaptarse fue algo complicado pero terminamos usando XP en lugar de SCRUM",
+      "5": "primero si es un servicio desarrollado llamaria al servicio accesediendo a las rutas.\r\nsi es un servicio externo primero protegeria las credenciales en el .env, e importaria las dependencias necesarias de python para manejarlo",
+      "6": "principalmente tengo una experiencia media, para desplegar un contenedor se necesita crear el archivo docker-compose o dockerfile, dependiendo del tipo de despliegue, en el dockerfile creamos la instancia para que la app arranque, jale dependencias y funcione en los puertos y docker-compose para iniciar el contenedor con la imagen",
+      "7": "en un equipo, ya que el trabajo se vuelve menos laborioso si estamos coordinados",
+      "8": "usaria las liberias de Flask-caching para facilitar el trabajo"
+    },
+    "evaluation": {
+      "score_general": 5.6,
+      "score_backend": 5.0,
+      "score_frontend": 7.0,
+      "score_bases_datos": 5.0,
+      "score_api_rest": 6.0,
+      "score_python": 6.0,
+      "porcentaje_domino": 56,
+      "areas_dominio": [
+        "Uso de metodologías ágiles"
+      ],
+      "areas_mejorar": [
+        "Dominio de tecnologías de backend (Flask, FastAPI)",
+        "Experiencia laboral en desarrollo de aplicaciones web empresariales",
+        "Uso efectivo de Docker y contenedores"
+      ],
+      "fortalezas": [
+        "Comunicación clara y concisa",
+        "Ejemplos concretos y auténticos",
+        "Motivación para aprender y mejorar"
+      ],
+      "debilidades": [
+        "Falta de experiencia laboral en desarrollo de aplicaciones web empresariales",
+        "Vaguedad en la respuesta a la pregunta 4 sobre metodologías ágiles",
+        "No menciona experiencia con bases de datos relacionales (PostgreSQL, MySQL)"
+      ],
+      "recomendaciones": [
+        "Aprender y mejorar habilidades en desarrollo de aplicaciones web empresariales",
+        "Desarrollar experiencia laboral en equipo",
+        "Mejorar dominio de tecnologías de backend (Flask, FastAPI)"
+      ],
+      "veredicto": "NO APTO"
+    },
+    "cv_filename": "Juan Pérez.pdf"
+  },
+  {
+    "id": 1002,
+    "nombre": "Carlos Mendoza",
+    "titulo": "Desarrollador Full Stack",
+    "score_general": 6.0,
+    "veredicto": "NO APTO",
+    "created_at": "2026-06-17T04:56:16.968400",
+    "candidate_profile": {
+      "años_experiencia": 5,
+      "backend": [
+        "Node.js",
+        "Java"
+      ],
+      "bases_datos": [
+        "PostgreSQL",
+        "MongoDB"
+      ],
+      "certificaciones": [
+        "AWS Cloud Practitioner"
+      ],
+      "cloud": [
+        "AWS básico"
+      ],
+      "debilidades": [],
+      "experiencia": "",
+      "fortalezas": [],
+      "frontend": [
+        "React",
+        "JavaScript",
+        "CSS",
+        "HTML"
+      ],
+      "idiomas": [
+        "Español (Nativo)",
+        "Inglés (Avanzado)"
+      ],
+      "nombre": "Carlos Mendoza",
+      "resumen": "Desarrollador Full Stack con experiencia en aplicaciones web modernas.",
+      "stack_tecnologico": [
+        "Node.js",
+        "Express",
+        "PostgreSQL",
+        "Docker"
+      ],
+      "titulo": "Desarrollador Full Stack"
+    },
+    "questions": [
+      {
+        "id": 1,
+        "question": "¿Cómo manejarías una situación en la que un desarrollador junior te pide ayuda con un problema complejo en React, pero no tienes experiencia directa con ese framework?",
+        "type": "technical"
+      },
+      {
+        "id": 2,
+        "question": "¿Dónde te ves profesionalmente en 5 años?",
+        "type": "hr"
+      },
+      {
+        "id": 3,
+        "question": "¿Cómo optimizarías el rendimiento de una aplicación web que utiliza Node.js y PostgreSQL para manejar un gran volumen de datos?",
+        "type": "technical"
+      },
+      {
+        "id": 4,
+        "question": "What would you do if you noticed that a team member was not pulling their weight in a project and the deadline was approaching?",
+        "type": "hr"
+      },
+      {
+        "id": 5,
+        "question": "¿Cómo integrarías una API RESTful construida con Node.js y Express con un frontend hecho en React?",
+        "type": "technical"
+      },
+      {
+        "id": 6,
+        "question": "¿Cuáles son tus habilidades más valiosas para trabajar en equipo y cómo las has aplicado en proyectos pasados?",
+        "type": "hr"
+      },
+      {
+        "id": 7,
+        "question": "¿Cómo manejarías una situación en la que un desarrollador te pide cambiar el diseño de una página web ya implementada, pero no tienes experiencia en diseño gráfico?",
+        "type": "technical"
+      },
+      {
+        "id": 8,
+        "question": "¿Qué características de un equipo de desarrollo consideras esenciales para un proyecto exitoso y cómo has contribuido a crear ese tipo de ambiente en proyectos pasados?",
+        "type": "hr"
+      }
+    ],
+    "answers": {
+      "1": "llamaria a un senior especialista en react  que ayude al junior",
+      "2": "en un puesto mas alto, como senior o jefe de un equipo de desarrollo",
+      "3": "Para optimizar el rendimiento de aplicaciones web que utilizan Node.js y PostgreSQL, se pueden implementar las siguientes estrategias:\r\nUsar índices: Asegurarse de que las columnas que se consultan con frecuencia tengan índices para mejorar la velocidad de las consultas. \r\nAnálisis de consultas: Utilizar herramientas como EXPLAIN ANALYZE para entender cómo se ejecutan las consultas y optimizarlas según sea necesario. \r\nPaginación y limitar resultados: Implementar paginación para limitar la cantidad de datos que se cargan de una sola vez, lo que mejora la respuesta de la API. \r\nCaché con Redis: Cachear respuestas en Redis en lugar de hacer la misma consulta repetidamente a la base de datos, lo que puede aliviar la carga sobre la base de datos. \r\nMicroservicios por especialización: Dividir la API en microservicios según las funcionalidades, cada uno con su propia base de datos, para optimizar el rendimiento específico de cada uno sin afectar a otros.",
+      "4": "lo reportaría con recursos humanos para su cambio o expulcion del equipo lo mas pronto posible, reparto las tareas del miembro que no hace nada a otros integrandes y descartaria por completo su participacion.",
+      "5": "la APIREST Full la manejaria en Node.js optimizando los servicios o componentes, dependiendo si se usa microservicios u otra arquitectura, centralizaria los llamados en el frontend para evitar editar multiples archivos si se edita o añade mas cosas a la API y centralizaria las aqrquitecturas",
+      "6": "tengo la habilidad de comunicarme y escuchar, me gusta resivir feedback constante para mejorar y apoyar a mi equipo.",
+      "7": "solicitaria apoyo a un especialista en el desarrollo de mockups o diseño web, escucharia la sugerencias y lo mandaria al diseñador para tener en cuenta la UX y UI y salga segun lo pedido y sea facil de desarrollar y no tenga problema alguno en el desarrollo",
+      "8": "tener una separacion de tareas bien planteada.\r\naplicar metodologias de desarrollo como scrum o xp\r\nrealizar reuniones constantes y reportes de avance.\r\ncomunicacion entre todos los miembros del equipo."
+    },
+    "evaluation": {
+      "score_general": 6.0,
+      "score_backend": 7.0,
+      "score_frontend": 8.0,
+      "score_bases_datos": 9.0,
+      "score_api_rest": 6.0,
+      "score_python": 0.0,
+      "porcentaje_domino": 60,
+      "areas_dominio": [
+        "Optimización de consultas en PostgreSQL",
+        "Uso de índices y paginación para mejorar el rendimiento"
+      ],
+      "areas_mejorar": [
+        "Comunicación efectiva con el equipo",
+        "Gestión de conflictos y problemas dentro del equipo"
+      ],
+      "fortalezas": [
+        "Habilidades en Node.js y PostgreSQL",
+        "Conocimiento de estrategias para optimizar consultas"
+      ],
+      "debilidades": [
+        "Dificultad para comunicarse efectivamente con el equipo",
+        "No tiene experiencia en Python"
+      ],
+      "recomendaciones": [
+        "Desarrollar habilidades en comunicación y gestión de conflictos",
+        "Aprender a utilizar herramientas como EXPLAIN ANALYZE para optimizar consultas"
+      ],
+      "veredicto": "NO APTO"
+    },
+    "cv_filename": "CV_Carlos_Mendoza.pdf"
+  },
+  {
+    "id": 1003,
+    "nombre": "Carlos Mendoza",
+    "titulo": "Ingeniero de Datos / Cloud Engineer",
+    "score_general": 1.2,
+    "veredicto": "NO APTO",
+    "created_at": "2026-06-17T05:22:51.962686",
+    "candidate_profile": {
+      "años_experiencia": 5,
+      "backend": [
+        "Python",
+        "Go",
+        "Java"
+      ],
+      "bases_datos": [
+        "BigQuery",
+        "Snowflake",
+        "PostgreSQL",
+        "SQL Server"
+      ],
+      "certificaciones": [
+        "AWS Certified Data Engineer – Associate",
+        "Google Cloud Professional Data Engineer"
+      ],
+      "cloud": [
+        "Amazon Web Services (AWS)",
+        "Google Cloud Platform (GCP)"
+      ],
+      "debilidades": [],
+      "experiencia": "Diseñando e implementando arquitecturas de datos robustas, pipelines de ETL/ELT a gran escala y automatización de infraestructura en la nube para entornos analíticos empresariales.",
+      "fortalezas": [
+        "Diseño y optimización de pipelines de datos distribuidos en streaming y batch.",
+        "Modelamiento de data warehouses modernos para análisis predictivo.",
+        "Automatización de despliegues de infraestructura analítica como código."
+      ],
+      "frontend": [
+        "HTML",
+        "CSS",
+        "JavaScript (Básico)"
+      ],
+      "idiomas": [
+        "Español (Nativo)",
+        "Inglés (Avanzado / C1)"
+      ],
+      "nombre": "Carlos Mendoza",
+      "resumen": "Ingeniero de Datos y especialista Cloud con experiencia en diseño e implementación de arquitecturas de datos robustas, pipelines de ETL/ELT a gran escala y automatización de infraestructura en la nube.",
+      "stack_tecnologico": [
+        "Apache Spark",
+        "Python",
+        "AWS (EMR, Redshift)",
+        "Terraform",
+        "Airflow"
+      ],
+      "titulo": "Ingeniero de Datos / Cloud Engineer"
+    },
+    "questions": [
+      {
+        "id": 1,
+        "question": "¿Cómo optimizarías el rendimiento de un pipeline de ETL en BigQuery utilizando Apache Spark?",
+        "type": "technical"
+      },
+      {
+        "id": 2,
+        "question": "Cuéntame sobre una ocasión en la que tuviste que aprender algo completamente nuevo en poco tiempo.",
+        "type": "hr"
+      },
+      {
+        "id": 3,
+        "question": "¿Cómo abordarías el problema de escalabilidad en un data warehouse moderno utilizando PostgreSQL y AWS Redshift?",
+        "type": "technical"
+      },
+      {
+        "id": 4,
+        "question": "¿Dónde te ves profesionalmente en 5 años?",
+        "type": "hr"
+      },
+      {
+        "id": 5,
+        "question": "¿Cómo automatizarías el despliegue de una infraestructura analítica utilizando Terraform y AWS?",
+        "type": "technical"
+      },
+      {
+        "id": 6,
+        "question": "¿Cómo manejarías un conflicto con un compañero de equipo en un proyecto de análisis predictivo?",
+        "type": "hr"
+      },
+      {
+        "id": 7,
+        "question": "¿Cómo optimizarías el rendimiento de una consulta SQL utilizando PostgreSQL y AWS Redshift?",
+        "type": "technical"
+      },
+      {
+        "id": 8,
+        "question": "¿Qué características te gustan encontrar en un equipo de trabajo y por qué?",
+        "type": "hr"
+      }
+    ],
+    "answers": {
+      "1": "nose",
+      "2": "nose",
+      "3": "nose",
+      "4": "nose",
+      "5": "nose",
+      "6": "nose",
+      "7": "nose",
+      "8": "nose"
+    },
+    "evaluation": {
+      "score_general": 1.2,
+      "score_backend": 0.0,
+      "score_frontend": 1.0,
+      "score_bases_datos": 3.0,
+      "score_api_rest": null,
+      "score_python": null,
+      "porcentaje_domino": 12,
+      "areas_dominio": [
+        "bases_datos"
+      ],
+      "areas_mejorar": [
+        "backend",
+        "frontend"
+      ],
+      "fortalezas": [
+        "Experiencia en diseño e implementación de arquitecturas de datos robustas y pipelines de ETL/ELT a gran escala"
+      ],
+      "debilidades": [
+        "No presenta respuestas claras o concretas en las áreas evaluadas"
+      ],
+      "recomendaciones": [
+        "Reforzar conocimientos en backend y frontend para mejorar la capacidad de diseño e implementación de soluciones integrales"
+      ],
+      "veredicto": "NO APTO"
+    },
+    "cv_filename": "cv_prueba_carlos_mendoza.pdf"
+  }
+]

@@ -1,0 +1,103 @@
+{
+  "_api-B8Yke_N6.js": {
+    "file": "assets/api-B8Yke_N6.js",
+    "name": "api"
+  },
+  "_hooks.module-CRlFVXdR.js": {
+    "file": "assets/hooks.module-CRlFVXdR.js",
+    "name": "hooks.module",
+    "imports": [
+      "_preact.module-CG_WNkQ3.js"
+    ]
+  },
+  "_jsxRuntime.module-Couc4_xJ.js": {
+    "file": "assets/jsxRuntime.module-Couc4_xJ.js",
+    "name": "jsxRuntime.module",
+    "imports": [
+      "_preact.module-CG_WNkQ3.js"
+    ]
+  },
+  "_preact.module-CG_WNkQ3.js": {
+    "file": "assets/preact.module-CG_WNkQ3.js",
+    "name": "preact.module"
+  },
+  "_signals.module-mU_6tQk_.js": {
+    "file": "assets/signals.module-mU_6tQk_.js",
+    "name": "signals.module",
+    "imports": [
+      "_preact.module-CG_WNkQ3.js",
+      "_hooks.module-CRlFVXdR.js"
+    ]
+  },
+  "fresh:client-entry": {
+    "file": "assets/client-entry-D8s5iy_8.js",
+    "name": "client-entry",
+    "src": "fresh:client-entry",
+    "isEntry": true,
+    "imports": [
+      "_preact.module-CG_WNkQ3.js",
+      "_hooks.module-CRlFVXdR.js",
+      "_signals.module-mU_6tQk_.js"
+    ],
+    "css": [
+      "assets/client-entry-DjRppZur.css"
+    ]
+  },
+  "islands/Counter.tsx": {
+    "file": "assets/fresh-island__Counter-Dxu6BJec.js",
+    "name": "fresh-island__Counter",
+    "src": "islands/Counter.tsx",
+    "isEntry": true,
+    "imports": [
+      "_jsxRuntime.module-Couc4_xJ.js",
+      "_preact.module-CG_WNkQ3.js"
+    ]
+  },
+  "islands/InterviewList.tsx": {
+    "file": "assets/fresh-island__InterviewList-D5WQOkVg.js",
+    "name": "fresh-island__InterviewList",
+    "src": "islands/InterviewList.tsx",
+    "isEntry": true,
+    "imports": [
+      "_signals.module-mU_6tQk_.js",
+      "_hooks.module-CRlFVXdR.js",
+      "_api-B8Yke_N6.js",
+      "_jsxRuntime.module-Couc4_xJ.js",
+      "_preact.module-CG_WNkQ3.js"
+    ]
+  },
+  "islands/InterviewWizard.tsx": {
+    "file": "assets/fresh-island__InterviewWizard-BZ084p0n.js",
+    "name": "fresh-island__InterviewWizard",
+    "src": "islands/InterviewWizard.tsx",
+    "isEntry": true,
+    "imports": [
+      "_signals.module-mU_6tQk_.js",
+      "_hooks.module-CRlFVXdR.js",
+      "_api-B8Yke_N6.js",
+      "islands/QuestionEditor.tsx",
+      "_jsxRuntime.module-Couc4_xJ.js",
+      "_preact.module-CG_WNkQ3.js"
+    ]
+  },
+  "islands/QuestionEditor.tsx": {
+    "file": "assets/fresh-island__QuestionEditor-Dm34Ue1m.js",
+    "name": "fresh-island__QuestionEditor",
+    "src": "islands/QuestionEditor.tsx",
+    "isEntry": true,
+    "imports": [
+      "_hooks.module-CRlFVXdR.js",
+      "_jsxRuntime.module-Couc4_xJ.js",
+      "_preact.module-CG_WNkQ3.js"
+    ],
+    "dynamicImports": [
+      "node_modules/.deno/quill@2.0.3/node_modules/quill/quill.js"
+    ]
+  },
+  "node_modules/.deno/quill@2.0.3/node_modules/quill/quill.js": {
+    "file": "assets/quill-DBdyqm16.js",
+    "name": "quill",
+    "src": "node_modules/.deno/quill@2.0.3/node_modules/quill/quill.js",
+    "isDynamicEntry": true
+  }
+}

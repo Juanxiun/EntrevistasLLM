@@ -1,0 +1,50 @@
+# ==========================================
+# GITIGNORE GLOBAL (Frontend & Backend)
+# ==========================================
+
+# --- Python / Flask (Backend) ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.elc
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+.env
+.venv
+
+# Archivos de la base de datos local
+*.db
+*.sqlite3
+
+# Evitar subir archivos pesados / subidos por usuarios o reportes generados
+**/storage/uploads/*.pdf
+**/storage/reports/*
+!**/storage/reports/.gitkeep
+
+# Evitar subir caches de datasets si se regeneran de forma dinámica
+**/utils/fineTuning/hr_questions_cache.json
+
+# --- Deno / Fresh / Vite (Frontend) ---
+.deno/
+node_modules/
+npm/
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Mac/Windows archivos del sistema
+.DS_Store
+Thumbs.db
